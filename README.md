@@ -1,7 +1,7 @@
 # Visualizing fire scars through false color and EJI factors
 ## EDS 220 Final Project
 ![A Pacific Palisades neighborhood in the aftermath of the Palisades Fire](15791047_011125-cc-ap-palisades-fire-neighborhood-gone-1280-img.jpg)
-Image source: AP Photo/John Locher, [ABC7](https://abc7.com/post/wildfire-photos-show-destruction-deadly-southern-california-fires-palisades-eaton/15777981/)
+A Pacific Palisades neighborhood in the aftermath of the Palisades Fire. Photo credit: AP Photo/John Locher, [ABC7](https://abc7.com/post/wildfire-photos-show-destruction-deadly-southern-california-fires-palisades-eaton/15777981/)
 
 ## About
 This repository contains materials for the final project blog post for the course [EDS 220 - Working with Environmental Datasets](https://meds-eds-220.github.io/MEDS-eds-220-course/). This course is part of the [UCSB Masters in Environmental Data Science](https://bren.ucsb.edu/masters-programs/master-environmental-data-science). This repo contains 3 Jupyter Notebooks analyzing the impacts of the January 2025 Eaton and Palisades Fires. The first notebook, `false-color-imagery.ipynb` visualizes the burn scars from the fire through false color satellite imagery. The second one, `eji-palisades-eaton.ipynb` explores the . Finally, `palisades-eaton-analysis` contains the blog post combining the analyses and walking the reader through each step. All notebooks contain the necessary script to clean the data and perform the specified analysis.
